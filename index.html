@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section class="main-container">
+      <header>
+        <nav>
+          <div class="logo">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              overflow="visible"
+              preserveAspectRatio="none"
+              style="display: block"
+              viewBox="0 0 51 12"
+              aria-label="Redo company logo"
+              role="img"
+            >
+              <g id="Vector">
+                <path
+                  d="M46.6351 11.829C45.8264 11.829 45.1007 11.6517 44.4581 11.2972C43.8156 10.9427 43.3059 10.4442 42.9293 9.80158C42.5637 9.14792 42.3809 8.38348 42.3809 7.50825C42.3809 6.61087 42.5747 5.84089 42.9625 5.19831C43.3503 4.55574 43.871 4.06273 44.5246 3.71929C45.1783 3.36476 45.9039 3.1875 46.7016 3.1875C47.5104 3.1875 48.236 3.36476 48.8786 3.71929C49.5323 4.06273 50.0474 4.55574 50.4241 5.19831C50.8119 5.84089 51.0057 6.61087 51.0057 7.50825C51.0057 8.33917 50.8174 9.08145 50.4407 9.7351C50.0751 10.3888 49.56 10.9039 48.8952 11.2806C48.2416 11.6462 47.4882 11.829 46.6351 11.829ZM46.6518 10.2004C47.1281 10.2004 47.5436 10.0841 47.8981 9.85143C48.2637 9.6077 48.5518 9.28087 48.7623 8.87095C48.9728 8.46104 49.078 7.99572 49.078 7.47502C49.078 6.93215 48.9728 6.4613 48.7623 6.06246C48.5518 5.66362 48.2637 5.35896 47.8981 5.14846C47.5436 4.92688 47.1337 4.81609 46.6684 4.81609C46.1809 4.81609 45.7544 4.93242 45.3888 5.16508C45.0342 5.39773 44.7628 5.71902 44.5745 6.12894C44.3861 6.52777 44.292 6.98755 44.292 7.50825C44.292 8.07328 44.3972 8.56075 44.6077 8.97066C44.8293 9.3695 45.1173 9.67417 45.4719 9.88467C45.8375 10.0952 46.2308 10.2004 46.6518 10.2004Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  d="M36.5311 11.8322C35.7113 11.8322 35.0077 11.6383 34.4206 11.2506C33.8445 10.8517 33.3958 10.3255 33.0745 9.67184C32.7643 9.01819 32.6092 8.28699 32.6092 7.47823C32.6092 6.68055 32.7643 5.96043 33.0745 5.31785C33.3958 4.6642 33.85 4.14903 34.4372 3.77235C35.0244 3.38459 35.7223 3.19071 36.5311 3.19071C37.1072 3.19071 37.6445 3.31258 38.1431 3.55631C38.6416 3.78897 39.046 4.13241 39.3562 4.58665V0H41.2507V11.6328H39.4061L39.3562 10.3864C39.0903 10.8296 38.7081 11.1841 38.2095 11.45C37.711 11.7048 37.1515 11.8322 36.5311 11.8322ZM36.9465 10.187C37.4451 10.187 37.8716 10.0707 38.2262 9.83803C38.5807 9.60537 38.8576 9.28962 39.0571 8.89078C39.2565 8.48087 39.3562 8.02109 39.3562 7.51147C39.3562 6.92429 39.2399 6.43128 39.0072 6.03244C38.7856 5.6336 38.4865 5.33447 38.1098 5.13505C37.7442 4.93563 37.3509 4.83592 36.9299 4.83592C36.4646 4.83592 36.0492 4.95225 35.6836 5.18491C35.329 5.40648 35.0465 5.71669 34.836 6.11553C34.6366 6.50329 34.5369 6.96306 34.5369 7.49485C34.5369 8.01555 34.6421 8.48087 34.8526 8.89078C35.0631 9.28962 35.3456 9.60537 35.7002 9.83803C36.0658 10.0707 36.4812 10.187 36.9465 10.187Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  d="M27.8264 11.829C26.9955 11.829 26.2699 11.6462 25.6495 11.2806C25.029 10.9039 24.5416 10.3943 24.187 9.75172C23.8436 9.09807 23.6719 8.35025 23.6719 7.50825C23.6719 6.63302 23.8436 5.87412 24.187 5.23155C24.5416 4.58898 25.029 4.09043 25.6495 3.7359C26.2809 3.3703 27.0122 3.1875 27.8431 3.1875C28.6518 3.1875 29.3553 3.36476 29.9536 3.71929C30.5518 4.06273 31.0227 4.53912 31.3661 5.14846C31.7096 5.75779 31.8813 6.45022 31.8813 7.22574C31.8813 7.38085 31.8758 7.51933 31.8647 7.6412C31.8647 7.76307 31.8536 7.89601 31.8315 8.04004H25.5664C25.5996 8.47211 25.7104 8.85988 25.8987 9.20332C26.0871 9.53569 26.3419 9.79604 26.6632 9.98438C26.9955 10.1727 27.3722 10.2669 27.7932 10.2669C28.2474 10.2669 28.6297 10.1672 28.9399 9.96776C29.2612 9.76834 29.5104 9.48029 29.6877 9.10361H31.6653C31.5102 9.60216 31.2609 10.0564 30.9174 10.4663C30.5851 10.8762 30.1585 11.2086 29.6378 11.4634C29.1282 11.7071 28.5244 11.829 27.8264 11.829ZM25.583 6.72719H29.9536C29.9425 6.11786 29.7265 5.63593 29.3055 5.2814C28.8845 4.92688 28.3804 4.74962 27.7932 4.74962C27.2614 4.74962 26.7795 4.91026 26.3474 5.23155C25.9264 5.55284 25.6716 6.05138 25.583 6.72719Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  d="M15.2031 11.6328V0H19.0419C19.8618 0 20.5653 0.127407 21.1525 0.382221C21.7397 0.637034 22.1939 1.00818 22.5152 1.49565C22.8365 1.98312 22.9971 2.59245 22.9971 3.32366C22.9971 4.17673 22.77 4.847 22.3158 5.33447C21.8726 5.82194 21.2577 6.15431 20.4711 6.33157L23.7449 11.6328H21.5015L18.5933 6.64731H17.0976V11.6328H15.2031ZM17.0976 5.05196H19.0087C19.5405 5.05196 19.956 4.97995 20.2551 4.83592C20.5653 4.6919 20.7813 4.49248 20.9032 4.23766C21.0251 3.97177 21.086 3.6671 21.086 3.32366C21.086 2.96913 21.0251 2.66447 20.9032 2.40965C20.7813 2.14376 20.5653 1.94434 20.2551 1.81139C19.956 1.66737 19.5405 1.59536 19.0087 1.59536H17.0976V5.05196Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  clip-rule="evenodd"
+                  d="M4.20932 5.04773C2.89901 5.04773 1.8368 6.10995 1.8368 7.42026C1.8368 8.73057 2.89901 9.79279 4.20932 9.79279H12.4749V11.6296H4.20932C1.88458 11.6296 0 9.74501 0 7.42026C0 5.09552 1.88458 3.21094 4.20932 3.21094H10.4085V5.04773H4.20932Z"
+                  fill="var(--fill-0, black)"
+                  fill-rule="evenodd"
+                ></path>
+                <path
+                  clip-rule="evenodd"
+                  d="M10.029 4.13246L7.23438 1.33787L8.53319 0.0390625L12.6266 4.13246L8.53319 8.22586L7.23438 6.92705L10.029 4.13246Z"
+                  fill="var(--fill-0, black)"
+                  fill-rule="evenodd"
+                ></path>
+              </g>
+            </svg>
+          </div>
+          <div class="menu">Menu</div>
+        </nav>
+      </header>
+      <section class="image">
+        <img src="./images/image1.avif" alt="" />
+      </section>
+      <section class="card1">
+        <h1>Brand Guidelines</h1>
+        <div class="para">
+          <p>
+            This guide defines the visual language, design style, and principles
+            that shape a clear and consistent brand experience, no matter the
+            team or area of expertise.
+          </p>
+          <br>
+          <p>
+            At its core, Redo is about precision and clarity—just like our
+            mission to correct financial errors and optimize balance sheets.
+            This guide lays out the essential design standards that bring our
+            brand to life, from our color system and typography to accessibility
+            benchmarks and documentation.
+          </p>
+          <br>
+          <p>
+            Whether you're designing for digital platforms or printed materials,
+            these guidelines ensure every touchpoint reflects the trust and
+            efficiency at the heart of Redo.
+          </p>
+        </div>
+      </section>
+      <section class="card2">
+        <h1>Contents</h1>
+        <ol>
+            <li><span class="number">01</span><span class="list">Brand Stratergy</span></li>
+            <li><span class="number">02</span><span class="list">Personality</span></li>
+            <li><span class="number">03</span><span class="list">Logo</span></li>
+            <li><span class="number">04</span><span class="list">Color</span></li>
+            <li><span class="number">05</span><span class="list">Typography</span></li>
+            <li><span class="number">06</span><span class="list">Art Direction</span></li>
+        </ol>
+      </section>
+      <section class="card3">
+        <h1><span class="head-number">01</span><span class="head-name">Brand Stratergy</span></h1>
+        <div class="para">
+        <p>In the world of finance, mistakes happen—miscalculations, overlooked expenses, inefficiencies that silently erode profitability. Businesses lose money not because they aren’t earning, but because errors go unchecked.</p>
+        <br>
+        <p>Redo restores confidence in financial numbers</p>
+        <br>
+        <img src="./images/image2.avif" alt="">
+        <br>
+        <p>Born from the need for financial clarity, Redo was founded on a simple yet powerful mission: to correct financial errors and optimize balance sheets. We believe that precision is the key to profitability, and that businesses shouldn’t be held back by avoidable losses. With advanced technology and expert analysis, we uncover discrepancies, eliminate inefficiencies, and restore confidence in the numbers that drive success.</p>
+        <br>
+        <p>At Redo, we don’t just fix mistakes—we empower businesses to move forward with accuracy and efficiency. Because when the numbers are right, the future looks even brighter.</p>
+        </div>
+      </section>
+      <section class="card4">
+        <h1><span class="head-number">02</span><span class="head-name">Personality</span></h1>
+        <div class="para">
+          <p>Redo’s voice brings our brand to life through the words we write and speak. The way we communicate with customers has the power to transform their financial well-being. Through clear and intentional language, we make financial corrections simple, accessible, and stress-free. Our direct, approachable, and transparent voice ensures that fixing mistakes feels effortless—so our customers can move forward with confidence.</p>
+          <br>
+          <img src="./images/image3.avif" alt="">
+          <br>
+        </div>
+        <h2>Tone & Voice</h2>
+        <div class="para">
+          <h3>Our vision: why we exist</h3>
+          <p>To create a future where every business maximizes their potential.</p>
+        </div>
+        <div class="para">
+          <h3>Our Mission: what we do</h3>
+          <p>Correct financial errors and optimize balance sheets.</p>
+        </div>
+        <div class="para">
+          <h3>Our Promise: how we help</h3>
+          <p>Empower businesses to move forward with accuracy and efficiency.</p>
+        </div>
+        </div>
+      </section>
+      <section class="card5">
+        <h2>Sample Copy</h2>
+        <div class="para">
+          <h3>See an Error? We’ll Make It Right.</h3>
+          <p>Not sure what that unexpected charge is? Worried about an incorrect withdrawal? Instead of worrying or assuming the worst, let us investigate and resolve the issue for you. </p>
+        </div>
+        <div class="para">
+          <h3>Mistakes Don’t Have to Cost You—We’ve Got Your Back</h3>
+          <p>An overlooked charge or a simple accounting mistake shouldn’t throw off your financial plans. We step in to identify and correct these issues before they become bigger problems. </p>
+        </div>
+        <div class="para">
+          <h3>We Handle the Fix, You Focus on What Matters</h3>
+          <p>Your time is valuable, and dealing with financial errors shouldn’t take up more of it than necessary. Whether it’s an unexpected overdraft fee or a billing mistake, we take care of the correction process for you. </p>
+        </div>
+        <div class="para">
+          <h3>Your Finances, Fixed the Right Way</h3>
+          <p>Precision matters when it comes to financial corrections. A small error can have a big impact on your savings, credit score, or future financial goals. </p>
+        </div>
+      </section>
+      <section class="card6">
+        <h1><span class="head-number">03</span><span class="head-name">Logo</span></h1>
+        <div class="para">
+          <p>The Redo logo is a sleek, modern arrow that curves backward, symbolizing the power to rewind, correct, and optimize financial decisions. The reversed motion represents our core mission—helping businesses go back, fix errors, and recover lost value.</p>
+          <br>
+          <p>Designed with clean, sharp lines, the arrow conveys precision and efficiency, while its fluid motion suggests agility and adaptability in financial correction. The color palette reinforces trust and clarity—deep blues or greens for stability, complemented by bold accents to signify action and resolution.</p>
+          <br>
+          <p>More than just a symbol, the Redo logo embodies our commitment to turning financial missteps into opportunities for growth—because tin business, every mistake deserves a second chance.</p>
+          <br>
+          <div class="photo1">
+            <h3>Primary Lockup</h3>
+            <img src="./images/image4.avif" alt="">
+          </div>
+          <div class="photo2">
+            <h3>Clearspace</h3>
+            <img src="./images/image5.avif" alt="">
+          </div>
+          <div class="photo3">
+            <h3>Secondary Lockups</h3>
+            <img src="./images/image6.avif" alt="">
+          </div>
+          <div class="incorrect">
+            <h3>Incorrect Usage</h3>
+            <div class="first">
+              <img src="./images/image7.avif" alt="">
+              <p><img src="./images/cross.svg" alt="">Do not resize the mark</p>
+            </div>
+            <div class="second">
+              <img src="./images/image8.avif" alt="">
+              <p><img src="./images/cross.svg" alt="">Do not rotate the logo</p>
+            </div>
+            <div class="third">
+              <img src="./images/image9.avif" alt="">
+              <p><img src="./images/cross.svg" alt="">Do not chage the color of the mark alone</p>
+            </div>
+            <div class="fourth">
+              <img src="./images/image10.avif" alt="">
+              <p><img src="./images/cross.svg" alt="">Do not outline the logo</p>
+            </div>
+            <div class="fifth">
+              <img src="./images/image11.avif" alt="">
+              <p><img src="./images/cross.svg" alt="">Do not reverse the lockup</p>
+            </div>
+            <div class="sixth">
+              <img src="./images/image12.avif" alt="">
+              <p><img src="./images/cross.svg" alt="">Do not add gradients the logo</p>
+            </div>
+            <div class="partnership">
+              <h3>Partnership</h3>
+              <img src="./images/image13.avif" alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="card7">
+         <h1><span class="head-number">04</span><span class="head-name">Color</span></h1>
+         <div class="para">
+          <p>Redo’s color palette is designed to evoke trust, reliability, and financial clarity, ensuring that every touchpoint reflects our commitment to accuracy and efficiency.</p>
+          <br>
+          <p>Together, these colors create a strong, dependable, and forward-thinking brand identity, ensuring that Redo is instantly recognized as the go-to solution for financial corrections and optimization.</p>
+          <br>
+        </div>
+        <h3>Primary Palette</h3>
+        <div class="primary-palette">
+          <div class="orange"></div>
+          <div class="c-detail">
+            <p>Orange</p>
+            <p>Hex: #FA9819</p>
+          </div>
+          <div class="bluetint"></div>
+          <div class="c-detail">
+            <p>Blue Tint</p>
+            <p>Hex: #B6C9CF</p>
+          </div>
+          <div class="white"></div>
+          <div class="c-detail">
+            <p>White</p>
+            <p>Hex: #ffffff</p>
+          </div>
+          <div class="babyblue"></div>
+          <div class="c-detail">
+            <p>Baby Blue</p>
+            <p>Hex: #C6EBF7</p>
+          </div>
+        </div>
+        <h3>Secondary Palette</h3>
+        <div class="secondary-palette-1">
+          <div class="navy"></div>
+          <div class="c-detail">
+            <p>Navy</p>
+            <p>Hex: #1E3D59</p>
+          </div>
+          <div class="caption"></div>
+          <div class="c-detail">
+            <p>Caption</p>
+            <p>Hex: #48749E</p>
+          </div>
+          <div class="skyblue"></div>
+          <div class="c-detail">
+            <p>Sky Blue</p>
+            <p>Hex: #DEEEFE</p>
+          </div>
+          <div class="offblue"></div>
+          <div class="c-detail">
+            <p>Off-blue</p>
+            <p>Hex: #E8EBEF</p>
+          </div>
+        </div>
+        <div class="secondary-palette-2">
+          <div class="deeporange"></div>
+          <div class="c-detail">
+            <p>Deep Orange</p>
+            <p>Hex: #CD4900</p>
+          </div>
+          <div class="black"></div>
+          <div class="c-detail">
+            <p>Black</p>
+            <p>Hex: #000000</p>
+          </div>
+          <div class="darkgray"></div>
+          <div class="c-detail">
+            <p>Dark Grey</p>
+            <p>Hex: #A3A3A3</p>
+          </div>
+          <div class="gray"></div>
+          <div class="c-detail">
+            <p>Grey</p>
+            <p>Hex: #E5E5E5</p>
+          </div>
+        </div>
+        <h3>Gradient Palette</h3>
+        <div class="gradient">
+          <div class="g1">
+            <img src="./images/gradient1.avif" alt="">
+            <p>Gradient 1</p>
+          </div>
+          <div class="g2">
+            <img src="./images/gradient2.avif" alt="">
+            <p>Gradient 2</p>
+          </div>
+          <div class="g3">
+            <img src="./images/gradient3.avif" alt="">
+            <p>Gradient 3</p>
+          </div>
+          <div class="g4">
+            <img src="./images/gradient4.avif" alt="">
+            <p>Gradient 4</p>
+          </div>
+        </div>
+      </section>
+      <section class="card8">
+         <h1><span class="head-number">05</span><span class="head-name">Typography</span></h1>
+         <div class="diff-side">
+          <div class="para">
+           <p>Redo’s typography balances clarity and professionalism with a modern yet timeless type pairing, reinforcing our commitment to accuracy, efficiency, and financial stability.</p>
+           <br>
+           <img src="./images/text.avif" alt="">
+           <br>
+           <p>Primary Sans-Serif <span>(Rethink Sans Reg)</span> is a clean, modern sans-serif typeface that ensures legibility and precision across all digital and print materials. Its geometric structure reflects clarity, efficiency, and trust, making it the ideal choice for data-heavy content, dashboards, and user interfaces.</p>
+           <br>
+           <p>Secondary Serif <span>(Hedvig Letters Serif)</span> is a refined, authoritative serif font that adds a touch of tradition and credibility. Used for emphasis in headlines, reports, and financial documents, it reinforces Redo’s expertise and reliability in correcting financial discrepancies.</p>
+           <br>
+           <p>This sans-serif and serif combination creates a dynamic contrast—modern yet trustworthy, analytical yet approachable, ensuring Redo’s brand communication is always clear, professional, and dependable.</p>
+          </div>
+         </div>
+      </section>
+      <section class="card9">
+        <div class="top">
+         <h1><span class="head-number">06</span><span class="head-name">Art Direction</span></h1>
+         <p>Redo’s photography style reinforces our brand’s core values—trust, clarity, and financial empowerment—by showcasing visuals that reflect professionalism, accuracy, and control.</p>
+        </div>
+         <div class="para">
+          <br>
+          <div class="img img1"></div>
+          <p class="black-font">Clean & Casual</p>
+          <br>
+          <p>Photography should feature modern, well-lit workspaces with a clean and organized feel. The focus should be on clarit, avoiding clutter or overly dramatic compositions.</p>
+          <br>
+          <div class="img img2"></div>
+          <p class="black-font">Subtle Technology Integration</p>
+          <br>
+          <p>Photography should include elements of financial technology—computer screens displaying dashboards, tablets with data analytics, or hands interacting with financial tools—to highlight Redo’s tech-driven approach to error correction.</p>
+          <br>
+          <div class="img img3"></div>
+          <p class="black-font">Financial Storytelling</p>
+          <br>
+          <p>Images should capture real-world financial scenarios—professionals analyzing reports, business owners reviewing balance sheets, and teams discussing financial strategies. This reinforces Redo’s role in helping businesses take control of their finances.</p>
+          <br>
+          <div class="img img4"></div>
+          <p class="black-font">People with Confidence & Focus</p>
+          <br>
+          <p>Images should capture real-world financial scenarios—professionals analyzing reports, business owners reviewing balance sheets, and teams discussing financial strategies. This reinforces Redo’s role in helping businesses take control of their finances.</p>
+         </div>
+      </section>
+      <footer>
+        <div class="footer-top">
+        <div class="logo-footer"><svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              overflow="visible"
+              preserveAspectRatio="none"
+              
+              viewBox="0 0 51 12"
+              aria-label="Redo company logo"
+              role="img"
+            >
+              <g id="Vector">
+                <path
+                  d="M46.6351 11.829C45.8264 11.829 45.1007 11.6517 44.4581 11.2972C43.8156 10.9427 43.3059 10.4442 42.9293 9.80158C42.5637 9.14792 42.3809 8.38348 42.3809 7.50825C42.3809 6.61087 42.5747 5.84089 42.9625 5.19831C43.3503 4.55574 43.871 4.06273 44.5246 3.71929C45.1783 3.36476 45.9039 3.1875 46.7016 3.1875C47.5104 3.1875 48.236 3.36476 48.8786 3.71929C49.5323 4.06273 50.0474 4.55574 50.4241 5.19831C50.8119 5.84089 51.0057 6.61087 51.0057 7.50825C51.0057 8.33917 50.8174 9.08145 50.4407 9.7351C50.0751 10.3888 49.56 10.9039 48.8952 11.2806C48.2416 11.6462 47.4882 11.829 46.6351 11.829ZM46.6518 10.2004C47.1281 10.2004 47.5436 10.0841 47.8981 9.85143C48.2637 9.6077 48.5518 9.28087 48.7623 8.87095C48.9728 8.46104 49.078 7.99572 49.078 7.47502C49.078 6.93215 48.9728 6.4613 48.7623 6.06246C48.5518 5.66362 48.2637 5.35896 47.8981 5.14846C47.5436 4.92688 47.1337 4.81609 46.6684 4.81609C46.1809 4.81609 45.7544 4.93242 45.3888 5.16508C45.0342 5.39773 44.7628 5.71902 44.5745 6.12894C44.3861 6.52777 44.292 6.98755 44.292 7.50825C44.292 8.07328 44.3972 8.56075 44.6077 8.97066C44.8293 9.3695 45.1173 9.67417 45.4719 9.88467C45.8375 10.0952 46.2308 10.2004 46.6518 10.2004Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  d="M36.5311 11.8322C35.7113 11.8322 35.0077 11.6383 34.4206 11.2506C33.8445 10.8517 33.3958 10.3255 33.0745 9.67184C32.7643 9.01819 32.6092 8.28699 32.6092 7.47823C32.6092 6.68055 32.7643 5.96043 33.0745 5.31785C33.3958 4.6642 33.85 4.14903 34.4372 3.77235C35.0244 3.38459 35.7223 3.19071 36.5311 3.19071C37.1072 3.19071 37.6445 3.31258 38.1431 3.55631C38.6416 3.78897 39.046 4.13241 39.3562 4.58665V0H41.2507V11.6328H39.4061L39.3562 10.3864C39.0903 10.8296 38.7081 11.1841 38.2095 11.45C37.711 11.7048 37.1515 11.8322 36.5311 11.8322ZM36.9465 10.187C37.4451 10.187 37.8716 10.0707 38.2262 9.83803C38.5807 9.60537 38.8576 9.28962 39.0571 8.89078C39.2565 8.48087 39.3562 8.02109 39.3562 7.51147C39.3562 6.92429 39.2399 6.43128 39.0072 6.03244C38.7856 5.6336 38.4865 5.33447 38.1098 5.13505C37.7442 4.93563 37.3509 4.83592 36.9299 4.83592C36.4646 4.83592 36.0492 4.95225 35.6836 5.18491C35.329 5.40648 35.0465 5.71669 34.836 6.11553C34.6366 6.50329 34.5369 6.96306 34.5369 7.49485C34.5369 8.01555 34.6421 8.48087 34.8526 8.89078C35.0631 9.28962 35.3456 9.60537 35.7002 9.83803C36.0658 10.0707 36.4812 10.187 36.9465 10.187Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  d="M27.8264 11.829C26.9955 11.829 26.2699 11.6462 25.6495 11.2806C25.029 10.9039 24.5416 10.3943 24.187 9.75172C23.8436 9.09807 23.6719 8.35025 23.6719 7.50825C23.6719 6.63302 23.8436 5.87412 24.187 5.23155C24.5416 4.58898 25.029 4.09043 25.6495 3.7359C26.2809 3.3703 27.0122 3.1875 27.8431 3.1875C28.6518 3.1875 29.3553 3.36476 29.9536 3.71929C30.5518 4.06273 31.0227 4.53912 31.3661 5.14846C31.7096 5.75779 31.8813 6.45022 31.8813 7.22574C31.8813 7.38085 31.8758 7.51933 31.8647 7.6412C31.8647 7.76307 31.8536 7.89601 31.8315 8.04004H25.5664C25.5996 8.47211 25.7104 8.85988 25.8987 9.20332C26.0871 9.53569 26.3419 9.79604 26.6632 9.98438C26.9955 10.1727 27.3722 10.2669 27.7932 10.2669C28.2474 10.2669 28.6297 10.1672 28.9399 9.96776C29.2612 9.76834 29.5104 9.48029 29.6877 9.10361H31.6653C31.5102 9.60216 31.2609 10.0564 30.9174 10.4663C30.5851 10.8762 30.1585 11.2086 29.6378 11.4634C29.1282 11.7071 28.5244 11.829 27.8264 11.829ZM25.583 6.72719H29.9536C29.9425 6.11786 29.7265 5.63593 29.3055 5.2814C28.8845 4.92688 28.3804 4.74962 27.7932 4.74962C27.2614 4.74962 26.7795 4.91026 26.3474 5.23155C25.9264 5.55284 25.6716 6.05138 25.583 6.72719Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  d="M15.2031 11.6328V0H19.0419C19.8618 0 20.5653 0.127407 21.1525 0.382221C21.7397 0.637034 22.1939 1.00818 22.5152 1.49565C22.8365 1.98312 22.9971 2.59245 22.9971 3.32366C22.9971 4.17673 22.77 4.847 22.3158 5.33447C21.8726 5.82194 21.2577 6.15431 20.4711 6.33157L23.7449 11.6328H21.5015L18.5933 6.64731H17.0976V11.6328H15.2031ZM17.0976 5.05196H19.0087C19.5405 5.05196 19.956 4.97995 20.2551 4.83592C20.5653 4.6919 20.7813 4.49248 20.9032 4.23766C21.0251 3.97177 21.086 3.6671 21.086 3.32366C21.086 2.96913 21.0251 2.66447 20.9032 2.40965C20.7813 2.14376 20.5653 1.94434 20.2551 1.81139C19.956 1.66737 19.5405 1.59536 19.0087 1.59536H17.0976V5.05196Z"
+                  fill="var(--fill-0, black)"
+                ></path>
+                <path
+                  clip-rule="evenodd"
+                  d="M4.20932 5.04773C2.89901 5.04773 1.8368 6.10995 1.8368 7.42026C1.8368 8.73057 2.89901 9.79279 4.20932 9.79279H12.4749V11.6296H4.20932C1.88458 11.6296 0 9.74501 0 7.42026C0 5.09552 1.88458 3.21094 4.20932 3.21094H10.4085V5.04773H4.20932Z"
+                  fill="var(--fill-0, black)"
+                  fill-rule="evenodd"
+                ></path>
+                <path
+                  clip-rule="evenodd"
+                  d="M10.029 4.13246L7.23438 1.33787L8.53319 0.0390625L12.6266 4.13246L8.53319 8.22586L7.23438 6.92705L10.029 4.13246Z"
+                  fill="var(--fill-0, black)"
+                  fill-rule="evenodd"
+                ></path>
+              </g>
+            </svg>
+          </div>
+          <div class="anchors">
+            <a href="">Download Kit</a>
+            <a href="">Contact Us</a>
+            <a href="">Back to the top</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="btn-1">
+            <a href="">Redo</a>
+            <a href="">Legal</a>
+            <a href="">Privacy</a>
+          </div>
+          <div class="btn-2">
+            <a href="">All Rights Reserved</a>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>
